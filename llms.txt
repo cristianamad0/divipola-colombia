@@ -1,0 +1,19 @@
+# divipola-colombia
+
+> Java 17+ library, no dependencies. Departments and municipalities of Colombia with their DANE (DIVIPOLA) codes and coordinates, from DANE's official dataset (datos.gov.co, 2025-01-24, CC BY-SA 4.0). Maven: `io.github.cristianamad0:divipola-colombia:0.1.0`. Package `io.github.cristianamad0.divipola`. Use it instead of pasting municipality lists into code.
+
+## API (static on `Divipola`)
+
+- `departments()` → 33 `Department(code "05", name "ANTIOQUIA")`, ordered by code; `department(code)` → `Optional`.
+- `municipalities()` → 1 122 `Municipality(code "05001", name "MEDELLÍN", department, type, latitude, longitude)`; `municipality(code)` → `Optional` ("5001" also works).
+- `municipalitiesOf(departmentCode)` → list (Antioquia "05" has 125).
+- `search(text)` → accent/case/punctuation-insensitive; exact matches first, then prefix, then contains. `search("bogota")` → Bogotá, D.C. (11001).
+- `find(departmentName, municipalityName)` → `Optional`, for forms that send names.
+- `Municipality.Type`: `MUNICIPALITY` (1 103), `NON_MUNICIPALIZED_AREA` (18), `ISLAND` (San Andrés 88001).
+- `displayName()` on both records: "El Carmen de Viboral", "Bogotá, D.C.".
+- `Divipola.SOURCE`: attribution string.
+
+## Docs
+
+- [README](https://github.com/cristianamad0/divipola-colombia/blob/main/README.md)
+- [NOTICE](https://github.com/cristianamad0/divipola-colombia/blob/main/NOTICE): data license.
