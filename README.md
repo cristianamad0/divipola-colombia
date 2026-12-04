@@ -1,6 +1,6 @@
 # divipola-colombia
 
-[![CI](https://github.com/cristianamad0/divipola-colombia/actions/workflows/ci.yml/badge.svg)](https://github.com/cristianamad0/divipola-colombia/actions/workflows/ci.yml)
+[![CI](https://github.com/cristianamad0/divipola-colombia/actions/workflows/ci.yml/badge.svg)](https://github.com/cristianamad0/divipola-colombia/actions/workflows/ci.yml) [![Maven Central](https://img.shields.io/maven-central/v/io.github.cristianamad0/divipola-colombia)](https://central.sonatype.com/artifact/io.github.cristianamad0/divipola-colombia)
 
 Departamentos y municipios de Colombia con sus **códigos DANE (DIVIPOLA)** para Java 17+, **sin dependencias**. Sirve para los típicos selectores de departamento → municipio, validar códigos en formularios y reportes, o buscar un municipio por nombre sin preocuparse por tildes.
 
