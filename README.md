@@ -49,6 +49,12 @@ Cuando el DANE actualice la DIVIPOLA (por ejemplo, si se crea un municipio), se 
 - **Código:** [MIT](LICENSE).
 - **Datos** (`divipola.csv`): DANE, bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Si redistribuyes los datos, cita al DANE y comparte bajo la misma licencia. Mira [NOTICE](NOTICE).
 
+## Seguridad
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/cristianamad0/divipola-colombia/badge)](https://scorecard.dev/viewer/?uri=github.com/cristianamad0/divipola-colombia)
+
+Cada semana y en cada cambio a `main`, [OpenSSF Scorecard](https://scorecard.dev) revisa las prácticas de seguridad del repositorio: permisos de los workflows, acciones fijadas, dependencias al día y política de seguridad, entre otras. El detalle queda en la pestaña *Security* de GitHub.
+
 ## Contribuir
 
 Mira [CONTRIBUTING.md](CONTRIBUTING.md). Ideas: centros poblados, códigos postales, municipios vecinos o distancias entre municipios.
