@@ -1,6 +1,6 @@
 # divipola-colombia
 
-[![CI](https://github.com/cristianamad0/divipola-colombia/actions/workflows/ci.yml/badge.svg)](https://github.com/cristianamad0/divipola-colombia/actions/workflows/ci.yml) [![Maven Central](https://img.shields.io/maven-central/v/io.github.cristianamad0/divipola-colombia)](https://central.sonatype.com/artifact/io.github.cristianamad0/divipola-colombia) [![Javadoc](https://www.javadoc.io/badge/io.github.cristianamad0/divipola-colombia.svg)](https://www.javadoc.io/doc/io.github.cristianamad0/divipola-colombia)
+[![CI](https://github.com/cristianamad0/divipola-colombia/actions/workflows/ci.yml/badge.svg)](https://github.com/cristianamad0/divipola-colombia/actions/workflows/ci.yml) [![Maven Central](https://img.shields.io/maven-central/v/io.github.cristianamad0/divipola-colombia)](https://central.sonatype.com/artifact/io.github.cristianamad0/divipola-colombia) [![Javadoc](https://www.javadoc.io/badge/io.github.cristianamad0/divipola-colombia.svg)](https://www.javadoc.io/doc/io.github.cristianamad0/divipola-colombia) [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18334/badge)](https://www.bestpractices.dev/projects/18334)
 
 Departamentos y municipios de Colombia con sus **códigos DANE (DIVIPOLA)** para Java 17+, **sin dependencias**. Sirve para los típicos selectores de departamento → municipio, validar códigos en formularios y reportes, o buscar un municipio por nombre sin preocuparse por tildes.
 
@@ -54,6 +54,8 @@ Cuando el DANE actualice la DIVIPOLA (por ejemplo, si se crea un municipio), se 
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/cristianamad0/divipola-colombia/badge)](https://scorecard.dev/viewer/?uri=github.com/cristianamad0/divipola-colombia)
 
 Cada semana y en cada cambio a `main`, [OpenSSF Scorecard](https://scorecard.dev) revisa las prácticas de seguridad del repositorio: permisos de los workflows, acciones fijadas, dependencias al día y política de seguridad, entre otras. El detalle queda en la pestaña *Security* de GitHub.
+
+Además, [CodeQL](https://codeql.github.com) revisa el código y los workflows en cada pull request, las acciones están fijadas por SHA y [SECURITY.md](SECURITY.md) explica cómo reportar una vulnerabilidad.
 
 ## Contribuir
 
