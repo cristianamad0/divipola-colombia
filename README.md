@@ -49,6 +49,22 @@ Cuando el DANE actualice la DIVIPOLA (por ejemplo, si se crea un municipio), se 
 - **Código:** [MIT](LICENSE).
 - **Datos** (`divipola.csv`): DANE, bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Si redistribuyes los datos, cita al DANE y comparte bajo la misma licencia. Mira [NOTICE](NOTICE).
 
+## Promesas y cómo se comprueban
+
+Solo aparece aquí lo que una prueba o el build revisa. Las pruebas de propiedades generan miles de casos al azar con una semilla fija, así que si una falla, el mensaje trae el caso y se repite igual.
+
+| Promesa | Cómo se comprueba |
+| --- | --- |
+| Cada municipio tiene un código único de 5 cifras que empieza por el de su departamento, y buscarlo por código devuelve ese mismo municipio | `PropiedadesTest` lo revisa en todos los municipios, no en una muestra. |
+| Cada departamento tiene municipios, y la suma por departamento da el total | `PropiedadesTest`, en todos los departamentos. |
+| Las coordenadas caen dentro de un rectángulo que contiene a Colombia | `PropiedadesTest`, en todos los municipios (latitud de −5 a 14, longitud de −82 a −66). |
+| `search` y `find` ignoran mayúsculas y tildes | `PropiedadesTest` busca cada municipio con mayúsculas, minúsculas y tildes cambiadas al azar. |
+| Funciona en Java 17 y 21 | CI compila y corre todas las pruebas en ambas versiones en cada cambio. |
+| La cobertura no baja | JaCoCo mide líneas y ramas cubiertas; el build falla si quedan por debajo del piso fijado en `pom.xml`. La cifra de cada ejecución aparece en el resumen del job de CI. |
+| Los casos conocidos dan el resultado esperado | 6 pruebas de ejemplo con valores escritos a mano. |
+
+No cubren: las pruebas no comparan los datos con la publicación del DANE; vienen de la fuente que indica la sección Datos.
+
 ## Seguridad
 
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/cristianamad0/divipola-colombia/badge)](https://scorecard.dev/viewer/?uri=github.com/cristianamad0/divipola-colombia)
@@ -66,3 +82,5 @@ Mira [CONTRIBUTING.md](CONTRIBUTING.md). Ideas: centros poblados, códigos posta
 ## English
 
 Departments and municipalities of Colombia with their DANE (DIVIPOLA) codes for Java 17+, with no dependencies: 33 departments and 1,122 territorial units with coordinates, accent-insensitive search and display names. Code under MIT; the data file comes from DANE under CC BY-SA 4.0.
+
+What is tested: property-based tests over thousands of random inputs (fixed seed, so any failure can be replayed), plus example tests; CI on Java 17 and 21; a JaCoCo line and branch coverage floor that fails the build if coverage drops. Details in the Spanish table above.
